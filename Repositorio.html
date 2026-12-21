@@ -48,14 +48,14 @@
     }
 
     /* 🔹 HERO Repositorio – texto a la izquierda y foto del grupo a la derecha */
-    .hero-repositorio {
-      height: auto;
-      min-height: 420px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    section.hero.hero-repositorio {
+      height: auto !important;
+      min-height: 560px !important;
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
       gap: 40px;
-      padding: 50px 8%;
+      padding: 130px 8% 60px !important;  /* 130px arriba: el menú fijo tapa los primeros ~70px */
       text-align: left;
       box-sizing: border-box;
     }
@@ -67,12 +67,15 @@
 
     .hero-repositorio .hero-foto {
       flex: 0 0 auto;
+      margin: 0 !important;
+      padding: 0 !important;
+      transform: none !important;
     }
 
     .hero-repositorio .hero-foto img {
       display: block;
-      width: 320px;
-      height: 420px;
+      width: 300px;
+      height: 400px;
       object-fit: cover;
       object-position: center 45%;
       border-radius: 16px;
@@ -82,8 +85,9 @@
 
     /* 🔹 Ajuste SOLO para celular (hero tipo tarjeta) */
     @media (max-width: 768px) {
-      .hero-repositorio {
-        height: auto;
+      section.hero.hero-repositorio {
+        height: auto !important;
+        min-height: 0 !important;
         flex-direction: column;
         padding: 80px 20px !important;
         text-align: center !important;
@@ -101,7 +105,7 @@
 
       .hero-repositorio .hero-foto img {
         width: 100%;
-        max-width: 300px;
+        max-width: 280px;
         height: auto;
         aspect-ratio: 3 / 4;
       }
