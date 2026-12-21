@@ -81,6 +81,12 @@
     .mapa-container {
       margin-top: 40px;
     }
+
+    .ubicacion-texto {
+      text-align: center;
+      color: #222;
+      margin-top: 8px;
+    }
   </style>
 
   <!-- 🔧 FIX SOLO PARA CELULAR (HERO IGUAL QUE INDEX, SIN TOCAR MENÚ) -->
@@ -176,7 +182,6 @@
            text-align: center;
            padding: 80px 20px;
            border-radius: 20px;
-           backdrop-filter: blur(10px);
            box-shadow: 0 0 40px rgba(0,0,0,0.25);">
 
     <div class="hero-content" data-aos="fade-up">
@@ -192,17 +197,20 @@
         <!-- Botones -->
         <div class="contact-buttons">
 
-          <a href="https://instagram.com/sigacuis" target="_blank" class="contact-btn">
+          <a href="https://instagram.com/sigacuis" target="_blank" rel="noopener noreferrer" class="contact-btn">
             <i class="fa-brands fa-instagram"></i> Instagram
           </a>
 
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sigac@uis.edu.co"
-             target="_blank" class="contact-btn">
+          <a href="mailto:sigac@uis.edu.co" class="contact-btn">
             <i class="fa-solid fa-envelope"></i> Correo
           </a>
 
-          <a href="https://www.linkedin.com/company/sigac/posts/?feedView=all" target="_blank" class="contact-btn">
+          <a href="https://www.linkedin.com/company/sigac/" target="_blank" rel="noopener noreferrer" class="contact-btn">
             <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+
+          <a href="https://www.youtube.com/@semillerogeofisicauis9100" target="_blank" rel="noopener noreferrer" class="contact-btn">
+            <i class="fa-brands fa-youtube"></i> YouTube
           </a>
 
         </div>
@@ -215,18 +223,21 @@
   <!-- 🔹 MAPA UIS -->
   <section class="section" data-aos="fade-up">
     <h2 style="text-align:center; color:#a00;">Ubicación</h2>
+    <p class="ubicacion-texto">Universidad Industrial de Santander, Bucaramanga, Santander, Colombia</p>
 
     <div class="mapa-container">
       <iframe
+        title="Mapa de la Universidad Industrial de Santander"
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.9967562464143!2d-73.12151242407943!3d7.137003692885069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e68156f7c8a7a89%3A0xc94467e5a3989c0b!2sUniversidad%20Industrial%20de%20Santander!5e0!3m2!1es!2sco!4v1700000000000"
-        width="100%" height="350" style="border:0;" allowfullscreen loading="lazy">
+        width="100%" height="350" style="border:0;" allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
       </iframe>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <p>© 2025 Semillero SIGAC | Geofísica Aplicada y Computacional</p>
+    <p>© 2027 Semillero SIGAC | Geofísica Aplicada y Computacional</p>
   </footer>
 
   <script>
