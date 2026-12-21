@@ -47,16 +47,44 @@
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
     }
 
-    /* 🔹 HERO Repositorio – altura en PC (igual que Publicaciones) */
+    /* 🔹 HERO Repositorio – texto a la izquierda y foto del grupo a la derecha */
     .hero-repositorio {
-      height: 35vh;
-      min-height: 300px;
+      height: auto;
+      min-height: 420px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      padding: 50px 8%;
+      text-align: left;
+      box-sizing: border-box;
+    }
+
+    .hero-repositorio .hero-texto {
+      flex: 1 1 380px;
+      max-width: 600px;
+    }
+
+    .hero-repositorio .hero-foto {
+      flex: 0 0 auto;
+    }
+
+    .hero-repositorio .hero-foto img {
+      display: block;
+      width: 320px;
+      height: 420px;
+      object-fit: cover;
+      object-position: center 45%;
+      border-radius: 16px;
+      border: 4px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
     }
 
     /* 🔹 Ajuste SOLO para celular (hero tipo tarjeta) */
     @media (max-width: 768px) {
       .hero-repositorio {
         height: auto;
+        flex-direction: column;
         padding: 80px 20px !important;
         text-align: center !important;
         justify-content: center !important;
@@ -66,8 +94,16 @@
         box-shadow: 0 0 40px rgba(0,0,0,0.25);
       }
 
-      .hero-repositorio > div {
+      .hero-repositorio .hero-texto {
+        flex: 0 0 auto;
         max-width: 650px !important;
+      }
+
+      .hero-repositorio .hero-foto img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        aspect-ratio: 3 / 4;
       }
 
       /* el video ocupa el ancho y no se sale */
@@ -128,19 +164,19 @@
            background-size: cover;
            background-position: center center;
            background-attachment: fixed;
-           color: #fff;
-           display: flex;
-           justify-content: flex-start;
-           align-items: flex-start;
-           padding: 8% 0 0 8%;
-           text-align: left;">
-    <div data-aos="fade-right" style="max-width: 600px;">
+           color: #fff;">
+    <div class="hero-texto" data-aos="fade-right">
       <h1 style="font-size: 3.2rem; color: #ffffff; margin-bottom: 1rem;">Repositorio SIGAC</h1>
       <p style="font-size: 1.3rem; color: #f0f0f0; margin-bottom: 2rem;">
         Datos abiertos de proyectos geofísicos: sísmica, gravimetría, magnetometría y más.
       </p>
       <a href="https://mailuis-my.sharepoint.com/:f:/g/personal/sigac_uis_edu_co/EqYnUg-1KdtEuvuX09qk1qsB4sd3w2jlTmZKWdsHA1kbnQ"
-         target="_blank" class="btn-primary">Ir al repositorio</a>
+         target="_blank" rel="noopener noreferrer" class="btn-primary">Ir al repositorio</a>
+    </div>
+
+    <!-- Foto del grupo -->
+    <div class="hero-foto" data-aos="fade-left">
+      <img src="images/GRUPO_SIGAC.jpg" alt="Integrantes del semillero SIGAC junto a su póster en la XVII Semana Técnica de Geología">
     </div>
   </section>
 
@@ -159,6 +195,15 @@
     <h2>Proyectos Geofísicos</h2>
     <div class="cards">
 
+      <!-- Proyecto Oil Slicks -->
+      <div class="card" data-aos="zoom-in">
+        <h3>Proyecto Oil Slicks</h3>
+        <!-- PENDIENTE: cambiar por una imagen propia del proyecto (por ejemplo, una imagen SAR con una mancha) -->
+        <img src="images/GRUPO_SIGAC.jpg" alt="Proyecto Oil Slicks" style="object-position: center 45%;">
+        <p>Datos del proyecto de detección, segmentación y análisis espaciotemporal de manchas de hidrocarburos en el mar Caribe colombiano con imágenes SAR y aprendizaje profundo.</p>
+        <a href="https://drive.google.com/drive/folders/1POjtvQAMpebz4cLWhfVaPwYFxWJRxQn1?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-secondary">Ver datos</a>
+      </div>
+
       <!-- 5ta Semana de la Geofísica -->
       <div class="card" data-aos="zoom-in">
         <h3>5ta Semana de la Geofísica (2025)</h3>
@@ -170,7 +215,7 @@
       <!-- Proyecto Finca Villa Yage-->
       <div class="card" data-aos="zoom-in">
         <h3>Proyecto Villa Yage (2025)</h3>
-        <img src="images/Salida.jpg" alt="Maestría 2024">
+        <img src="images/Salida.jpg" alt="Proyecto Villa Yage (2025)">
         <p>Adquisición de datos TRE en Piedecuesta y reportes de procesamiento.</p>
         <a href="https://mailuis-my.sharepoint.com/:f:/g/personal/sigac_uis_edu_co/IgA_8WhwjA0eRJNHec3eFvOVAc98d57rwcOYCvUPAcZPwHY?e=0rAE2Y" target="_blank" class="btn-secondary">Ver datos</a>
       </div>
@@ -245,7 +290,7 @@
 
   <!-- 🔹 FOOTER -->
   <footer>
-    <p>© 2025 Semillero SIGAC | Geofísica Aplicada y Computacional</p>
+    <p>© 2027 Semillero SIGAC | Geofísica Aplicada y Computacional</p>
   </footer>
 
   <script>
@@ -286,4 +331,3 @@
   </script>
 </body>
 </html>
-
