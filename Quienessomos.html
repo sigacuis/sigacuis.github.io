@@ -2,122 +2,97 @@
 <html lang="es">
    <head>
       <meta charset="utf-8">
-      <title>Página Web SIGAC</title>
-   <link rel="icon" href="images\SIGAC2.png" type="image/x-icon">
+      <title>Información general | SIGAC</title>
+      <link rel="icon" href="images/SIGAC2.png" type="image/png">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="description" content="Repositorio de datos geofísicos, Semillero de Investigación en Geofísica Aplicada y Computacional, Universidad Industrial de Santander, UIS, SIGAC, Geofísica computacional, Métodos geofísicos">
-      <meta name="author" content="">
+      <meta name="author" content="SIGAC - Semillero de Investigación en Geofísica Aplicada y Computacional">
       <!-- Le styles -->
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
       <style>
-      body {
-          font-family: Arial, sans-serif;
-          margin: 0;
-          padding: 0;
-      }
+         body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+         }
 
-      header {
-          background-color: #004d99;
-          padding: 20px;
-          color: white;
-      }
+         header {
+            background-color: #004d99;
+            padding: 20px;
+            color: white;
+         }
 
-      nav {
-          display: flex;
-          justify-content: space-around;
-      }
+         nav {
+            display: flex;
+            justify-content: space-around;
+         }
 
-      nav a {
-          color: white;
-          text-decoration: none;
-          font-size: 18px;
-          padding: 10px 15px;
-      }
+         nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 10px 15px;
+         }
 
-      nav a:hover {
-          background-color: #003366;
-          border-radius: 5px;
-      }
-      body {
-          font-family: Arial, sans-serif;
-          margin: 0;
-          padding: 0;
-          display: flex;
-          flex-direction: column;
-          min-height: 100vh;
-      }
-      #footer {
-          background-color: #333;
-          color: white;
-          text-align: center;
-          padding: 10px 0;
-          margin-top: auto; /* Asegura que el pie de página se mantenga al fondo */
-      }
-      #footer a {
-          color: #ffcc00; /* Color para los enlaces */
-          text-decoration: none; /* Sin subrayado */
-      }
-  </style>
+         nav a:hover {
+            background-color: #003366;
+            border-radius: 5px;
+         }
+
+         #footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: auto; /* Asegura que el pie de página se mantenga al fondo */
+         }
+
+         #footer a {
+            color: #ffcc00; /* Color para los enlaces */
+            text-decoration: none; /* Sin subrayado */
+         }
+
+         /* Misión y Visión: se apilan en pantallas pequeñas */
+         .mv-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            width: 100%;
+         }
+
+         .mv-card {
+            flex: 1 1 300px;
+            max-width: 45%;
+            margin: 0 10px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            box-sizing: border-box;
+         }
+
+         @media (max-width: 768px) {
+            .mv-card {
+               max-width: 100%;
+               flex-basis: 100%;
+            }
+         }
+      </style>
    </head>
-   <style>
-      body {
-          font-family: Arial, sans-serif;
-          margin: 0;
-          padding: 0;
-      }
-
-      header {
-          background-color: #004d99;
-          padding: 20px;
-          color: white;
-      }
-
-      nav {
-          display: flex;
-          justify-content: space-around;
-      }
-
-      nav a {
-          color: white;
-          text-decoration: none;
-          font-size: 18px;
-          padding: 10px 15px;
-      }
-
-      nav a:hover {
-          background-color: #003366;
-          border-radius: 5px;
-      }
-      body {
-          font-family: Arial, sans-serif;
-          margin: 0;
-          padding: 0;
-          display: flex;
-          flex-direction: column;
-          min-height: 100vh;
-      }
-      #footer {
-          background-color: #333;
-          color: white;
-          text-align: center;
-          padding: 10px 0;
-          margin-top: auto; /* Asegura que el pie de página se mantenga al fondo */
-      }
-      #footer a {
-          color: #ffcc00; /* Color para los enlaces */
-          text-decoration: none; /* Sin subrayado */
-      }
-  </style>
    <body>
       <div class="container">
-         <div id="header"></div> 
+         <div id="header"></div>
          <script>
           fetch('components/header.html').then(response => response.text()).then(data =>{
              document.getElementById('header').innerHTML = data
           })
-         </script> 
+         </script>
          <div class="masthead">
             <div class="navbar">
                <div class="navbar-inner">
@@ -132,7 +107,7 @@
             </div>
          </div>
          <hr>
-         
+
 
          <!-- Content -->
          <div class="content" style="max-width: 1000px; margin: 0 auto;"> <!-- Limita el ancho máximo y centra el contenido -->
@@ -148,7 +123,7 @@
                            </tr>
                            <tr>
                               <td style="padding: 8px; border: 1px solid #dee2e6;"><strong>Años Activos</strong></td>
-                              <td style="padding: 8px; border: 1px solid #dee2e6;">13 años (2012 - Actualidad)</td>
+                              <td style="padding: 8px; border: 1px solid #dee2e6;">Desde 2012 hasta la actualidad</td>
                            </tr>
                            <tr>
                               <td style="padding: 8px; border: 1px solid #dee2e6;"><strong>Grupo de Investigación</strong></td>
@@ -165,21 +140,20 @@
 
             <!-- Misión y Visión -->
             <section id="mision-vision" class="my-5" style="margin-top: 25px;">
-               <h2 style="text-align: center;"> Filosofía Institucional</h2>
-               <div style="display: flex; justify-content: center; margin-top: 20px; width: 100%;">
-                  <div style="flex: 0 0 45%; margin: 0 10px; padding: 15px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); border-radius: 8px;">
+               <h2 style="text-align: center;">Filosofía Institucional</h2>
+               <div class="mv-row">
+                  <div class="mv-card">
                         <h3 style="text-align: center;">Misión</h3>
                         <p style="color: #000; line-height: 1.5; text-align: justify;">
                            El Semillero de Investigación en Geofísica Aplicada y Computacional (SIGAC) tiene como objetivo contribuir al conocimiento haciendo énfasis en el entendimiento geofísico y computacional de las geociencias, con el apoyo de estudiantes, profesores y personas interesadas en el campo de estudio.
                         </p>
                   </div>
-                  <div style="flex: 0 0 45%; margin: 0 10px; padding: 15px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); border-radius: 8px;">
+                  <div class="mv-card">
                      <h3 style="text-align: center;">Visión</h3>
                      <p style="color: #000; line-height: 1.5; text-align: justify;">
                          El Semillero de Investigación en Geofísica Aplicada y Computacional (SIGAC) busca consolidarse como un semillero que promueva la investigación estudiantil no solo a nivel nacional sino internacional, generando y adecuando proyectos científicos a través del desarrollo investigativo y social entre los estudiantes del programa, con el apoyo de profesionales comprometidos con el porvenir geocientífico.
                      </p>
                  </div>
-                 
                </div>
             </section>
 
@@ -191,7 +165,7 @@
                   <p style="color: #000; line-height: 1.5; text-align: justify;">Actualmente, SIGAC está compuesto por estudiantes de pregrado y posgrado de diversas disciplinas (Geología, Física, Ingeniería de Sistemas, Ingeniería Civil e Ingeniería de Petróleos), así como por profesionales vinculados a sectores industriales clave, tales como hidrocarburos, geotecnia e hidrogeología.</p>
                </div>
             </section>
-            
+
             <!-- Significado del Logo -->
             <section id="simbolos" class="my-5">
                <h2 style="text-align: center; margin-top: 25px;">Identidad Visual del SIGAC</h2>
@@ -209,57 +183,4 @@
                      <li><strong>Forma circular:</strong> La forma del logo simboliza la unidad y la integración de diferentes disciplinas y miembros (estudiantes, docentes y profesionales) que colaboran en el semillero. La estructura circular también sugiere un ciclo continuo de investigación, innovación y aprendizaje.</li>
                      <li><strong>Texto en el borde:</strong> El nombre completo del semillero, "Semillero de Investigación en Geofísica Aplicada y Computacional", está ubicado alrededor del borde, lo que resalta la formalidad y profesionalismo del grupo. La mención explícita de la Universidad Industrial de Santander (UIS) refleja el vínculo institucional, destacando el respaldo académico que define las actividades del semillero.</li>
                      <li><strong>Centro del logo – SIGAC:</strong> La prominencia del acrónimo "SIGAC" en el centro refleja el enfoque en la identidad del semillero como un colectivo con una visión clara y un propósito común: la investigación en geofísica aplicada y computacional.</li>
-                     <li><strong>Ondas geofísicas:</strong> Las ondas que se encuentran en la parte inferior del logo representan los fenómenos geofísicos, en particular las ondas sísmicas, un elemento clave en la investigación geofísica. Este diseño simboliza la dinámica y el movimiento que los miembros del semillero investigan y modelan, aludiendo también a la naturaleza aplicada de sus proyectos, que se centran en resolver problemas reales en áreas como la exploración de hidrocarburos, la geotecnia y la hidrogeología.</li>
-                     <li><strong>Colores:</strong> El uso de tonos rojos y dorados transmite seriedad, profesionalismo y dedicación. El color rojo refleja la pasión y el compromiso de los miembros del semillero, mientras que el dorado evoca la excelencia y la búsqueda del conocimiento.</li>
-                  </ul>
-               </div>
-            </section>
-
-
-
-
-
-
-            <!-- Reglamento -->
-            <section id="reglamento" class="my-5">
-               <h2 style="text-align: center; margin-top: 25px;">Ética y Normatividad</h2>
-               <div style="margin: 0 5px; padding: 15px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); border-radius: 8px;">
-                  <p style="color: #000; line-height: 1.5; text-align: justify;">
-                        El semillero de investigación se rige por los estatutos de la Universidad Industrial de Santander, lo que asegura que sus actividades y propuestas estén alineadas con las normativas institucionales vigentes. Todos los miembros, al formar parte del semillero, asumen el compromiso de velar por el buen nombre del grupo y de la universidad.
-                           El semillero de investigación se rige por los estatutos de la Universidad Industrial de Santander, lo que asegura que sus actividades y propuestas estén alineadas con las normativas institucionales vigentes. Todos los miembros, al formar parte del semillero, asumen el compromiso de velar por el buen nombre del grupo y de la universidad.
-                       <strong><a href="https://uis.edu.co/uis-reglamentos-es/" target="_blank" style="color: inherit; text-decoration: none;">Para más información, consulte los reglamentos oficiales de la universidad.</a></strong>
-                  </p>
-                  <p style="color: #000; line-height: 1.5; text-align: justify;">
-                        Además de las normativas generales, el semillero establece las siguientes reglas específicas para sus integrantes:
-                  </p>
-                  <ul style="color: #000; line-height: 1.5; text-align: justify;">
-                        <li><strong>Asistencia Obligatoria:</strong> Todos los estudiantes de pregrado deben asistir de manera obligatoria y puntual a las actividades y reuniones programadas en el calendario oficial del semillero. En caso de no poder asistir, se deberá notificar con anticipación al coordinador del grupo, explicando las razones de la ausencia.</li>
-                        <li><strong>Presentación de Avances:</strong> Cada miembro del semillero debe presentar periódicamente los avances de su investigación, cumpliendo con los plazos establecidos por el coordinador. Estas presentaciones tienen como objetivo asegurar el progreso constante de los proyectos y fomentar el intercambio de ideas entre los participantes.</li>
-                        <li><strong>Cumplimiento de Responsabilidades:</strong> Cada miembro del semillero es responsable de cumplir con las tareas asignadas y con las responsabilidades inherentes a su participación en los proyectos, respetando los plazos establecidos. El compromiso y la eficiencia en el trabajo son fundamentales para el buen desarrollo de las actividades del grupo.</li>
-                        <li><strong>Compromiso con la Calidad Académica:</strong> Los miembros se comprometen a mantener altos estándares de calidad académica en todos los trabajos de investigación que presenten. Asimismo, se debe preservar la integridad científica, evitando cualquier conducta que comprometa la originalidad y rigor de las investigaciones.</li>
-                        <li><strong>Normas de Conducta y Respeto:</strong> Se espera que todos los miembros mantengan una actitud de respeto mutuo en las interacciones, promoviendo un ambiente colaborativo y profesional. Las discusiones y debates dentro del semillero deben realizarse en un marco de respeto por las opiniones de los demás, favoreciendo el crecimiento académico colectivo.</li>
-                        <li><strong>Presentación Personal y Uso del Uniforme:</strong> Los miembros del semillero deberán portar la camisa oficial del grupo en las actividades académicas y eventos oficiales que se decida portar esta. Además, se debe mantener una presentación personal adecuada, acorde a la importancia de dichas actividades, reflejando el compromiso y profesionalismo del semillero.</li>
-                  </ul>
-               </div>
-            </section>
-         </div>
-
-
-
-
-
-            <!-- Footer -->
-            <div id="footer"></div>
-            <script>
-               fetch('components/footer.html').then(response => response.text()).then(data => {
-                  document.getElementById('footer').innerHTML = data
-               })
-            </script>
-         </div>
-      </div>
-
-      <!-- Scripts -->
-      <script src="js/jquery-1.9.1.min.js"></script>
-      <script src="js/bootstrap.min.js"></script>
-   </body>
-</html>
+                     <li><strong>Ondas
