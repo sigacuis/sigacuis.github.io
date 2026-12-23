@@ -80,4 +80,13 @@
     "description": "Time-Domain Electromagnetic (TDEM) method has been widely used in environmental, hydrogeological, and mining studies. TDEM uses a transient current as its source, described by a waveform that presents two transmission moments: High Moment (HM) and Low Moment (LM), characterized by high and low currents, respectively.",
     "author": "Paul Goyes-Peñafiel, Erick E. Villamizar-Sanguino, Daniela Quintero-Madariaga, Ana Gabriela Mantilla-Dulcey, Sait Khurama-Velásquez"
   }
+    {
+    "title": "Physics-guided deep learning for joint inversion of vertical electrical sounding and magnetotelluric data",
+    "description": "Publicado en el Boletín de Geología, vol. 48, n.º 3, pp. 91-108. Enfoque de aprendizaje profundo guiado por la física para la inversión conjunta de datos de sondeos eléctricos verticales (SEV) y magnetotelúricos (MT).",
+    "author": "Goyes-Peñafiel, P., Pérez-Montejo, A., bin Waheed, U., Arguello, H.",
+    "date": "30 de Noviembre, 2026",
+    "image": "images/INV_CONJUN_ADRIAN.png",
+    "alt": "Inversión conjunta de datos de sondeos eléctricos verticales y magnetotelúricos",
+    "link": "https://doi.org/10.18273/revbol.v48n3-2026005"
+  },
 ]
